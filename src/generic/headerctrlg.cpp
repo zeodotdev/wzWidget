@@ -520,6 +520,7 @@ void wxHeaderCtrl::OnPaint(wxPaintEvent& WXUNUSED(event))
         if ( col.IsHidden() )
             continue;
 
+        const int colWidth = col.GetWidth();
         if ( xpos + colWidth < 0 )
         {
             // This column is not shown on screen because it is to the left of
