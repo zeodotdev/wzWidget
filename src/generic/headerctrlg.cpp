@@ -512,6 +512,7 @@ void wxHeaderCtrl::OnPaint(wxPaintEvent& WXUNUSED(event))
     wxAutoBufferedPaintDC dc(this);
     dc.Clear();
 
+    const unsigned int count = m_numColumns;
     int xpos = m_scrollOffset;
     for ( unsigned int i = 0; i < count; i++ )
     {
