@@ -340,8 +340,7 @@ extern int wxOSXGetIdFromSelector(SEL action );
 - (NSApplicationPresentationOptions)window:(NSWindow *)window
       willUseFullScreenPresentationOptions:(NSApplicationPresentationOptions)proposedOptions
 {
-    NSApplicationPresentationOptions options =
-        NSApplicationPresentationFullScreen | NSApplicationPresentationHideDock;
+    NSApplicationPresentationOptions options = proposedOptions;
 
     wxNonOwnedWindowCocoaImpl* windowimpl = [window WX_implementation];
     if ( windowimpl )
