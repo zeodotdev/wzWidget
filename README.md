@@ -1,3 +1,6 @@
+> [!WARNING]
+> **This fork is no longer maintained.** This repository is kept for reference only — no further updates, bug fixes, or support are planned. For the actively developed project, see upstream [wxWidgets](https://github.com/wxWidgets/wxWidgets).
+
 About
 -----
 
